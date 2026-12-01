@@ -29,4 +29,5 @@ I build **AI agents**, **developer tools**, **supply-chain security utilities**,
 
 ### Connect
 
-- Website: [tapognanipartners.com](https://tapognanipartners.com)
+- Website: [tapognanipartners.com](https://tapognanipartners.com) · [tapognani.com](https://tapognani.com/it)
+- LinkedIn: [Corrado Tapognani](https://www.linkedin.com/in/corrado-tapognani-667950137)
